@@ -1,13 +1,11 @@
 # Booker RunPod GPU Worker — Fish Speech 1.5
 #
-# Versions locked to known-good combo (2026-04 stable channel).
+# fish-speech ставится из git в Dockerfile (на PyPI его нет).
 # Torch не пиним — берётся из базового образа (2.4.0 + cu124).
 
 runpod>=1.7.0,<2.0
-fish-speech==1.5.0
 huggingface_hub>=0.24,<1.0
 soundfile>=0.12.1
 numpy>=1.26,<2.0
 scipy>=1.11
-# librosa нужна fish-speech для resample
 librosa>=0.10.1
